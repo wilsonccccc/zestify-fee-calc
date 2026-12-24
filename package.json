@@ -1,0 +1,26 @@
+{
+  "name": "zestify-fee-calc",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & MCP server for payment processor fee and reverse-charge gross-up calculations (Stripe, PayPal, Square, Etsy, Shopify, Upwork). Built by Zestify Tools.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://zestify7.online/stripe-fee-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zestifym1771-sketch/zestify-fee-calc.git"
+  },
+  "bin": {
+    "zestify-fee-calc": "./bin/cli.mjs",
+    "zestify-fee-mcp": "./bin/mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/calc.mjs"
+  },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "keywords": ["stripe", "paypal", "fee-calculator", "ecommerce", "freelance", "mcp", "mcp-server", "cli"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/calc.test.mjs",
+    "mcp": "node ./bin/mcp.mjs"
+  }
+}
