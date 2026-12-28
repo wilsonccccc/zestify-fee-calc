@@ -2,14 +2,14 @@
 
 Zero-dependency CLI & MCP server for calculating payment processor fees and reverse-charge gross-up amounts (`Stripe`, `PayPal`, `Square`, `Shopify`, `Etsy`, `Upwork`).
 
-Want all **28 free browser calculators & PDF invoice generator**? Visit **[Zestify Tools](https://zestify7.online/)** or the **[Stripe Fee Calculator](https://zestify7.online/stripe-fee-calculator/)**.
+Want all **200+ free browser calculators (seller fees, payment gateways, freelance rates, and margin tools)**? Visit **[Zestify Tools](https://zestify7.online/)** or the **[Stripe Fee Calculator](https://zestify7.online/stripe-fee-calculator/)**.
 
 ## Quick Start
 
 ```bash
-npx zestify-fee-calc 100 stripe_us
-npx zestify-fee-calc 250 paypal_us --json
-npx zestify-fee-calc --list
+npx -y github:zestifym1771-sketch/zestify-fee-calc 100 stripe_us
+npx -y github:zestifym1771-sketch/zestify-fee-calc 250 paypal_us --json
+npx -y github:zestifym1771-sketch/zestify-fee-calc --list
 ```
 
 ## MCP Server
@@ -19,11 +19,14 @@ npx zestify-fee-calc --list
   "mcpServers": {
     "zestify-fee-calc": {
       "command": "npx",
-      "args": ["-y", "--package=zestify-fee-calc", "zestify-fee-mcp"]
+      "args": ["-y", "--package=github:zestifym1771-sketch/zestify-fee-calc", "zestify-fee-mcp"]
     }
   }
 }
 ```
+
+### Exposed Tools
+- `calculate_processor_fee` — Calculate net payout, fee breakdown, and reverse-charge gross-up for Stripe, PayPal, Square, Shopify, Etsy, and Upwork.
 
 ## License
 
